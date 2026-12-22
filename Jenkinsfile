@@ -13,14 +13,14 @@ pipeline {
         stage('Build') {
             steps {
                 echo 'Verifying Python application...'
-                bat 'python -m py_compile app.py'
+                bat '"C:\\Users\\LENOVO\\AppData\\Local\\Programs\\Python\\Python314\\python.exe" -m py_compile app.py'
             }
         }
 
         stage('Automated Testing') {
             steps {
                 echo 'Running unit tests...'
-                bat 'python -m unittest app -v'
+                bat '"C:\\Users\\LENOVO\\AppData\\Local\\Programs\\Python\\Python314\\python.exe" -m unittest app -v'
             }
         }
     }
