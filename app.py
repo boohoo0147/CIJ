@@ -15,9 +15,9 @@ class TestCalculator(unittest,TestCase):
 
 if __name__="__main__":
   print("Student Calculator Application")
+  print("Multiplication: ",multiply(5,4))
   print("Addition: ",add(20,10))
   print("Subtraction: ",subtraction(20,10))
-  print("Multiplication: ",multiply(5,4))
   print("Executed automated test...")
   unittest.main(argv=['first-arg-is-ignored'],exit=False)
   
